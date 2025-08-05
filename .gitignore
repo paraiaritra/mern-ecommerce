@@ -1,5 +1,43 @@
-node_modules
-uploads
-images
+# dependencies
+node_modules/
+
+# uploads & images
+uploads/
+images/
+img/
+
+# lock file
 package-lock.json
-img
+
+# builds
+build/
+dist/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# dotenv
+.env
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# OS/system files
+.DS_Store
+Thumbs.db
+
+# Windows system files
+*.log
+*.tmp
+
+# Database files
+*.sqlite
+
+# Coverage reports
+coverage/
+
+# History folders
+.history
